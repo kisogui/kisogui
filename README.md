@@ -10,7 +10,7 @@
 
 ### 🔧 Minhas Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,docker,mysql,dotnet,csharp" />
+  <img src="https://skillicons.dev/icons?i=python,docker,mysql,dotnet,java" />
 </p>
 
 ---
