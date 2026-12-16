@@ -20,7 +20,7 @@
 ## `> contato`
 
 <p align="center">
-  <a href="https://linkedin.com/in/guilhermesq-dev"><img src="./linkedin.svg" alt="LinkedIn" width="280" /></a>
-  <a href="mailto:guilherme.squirino@gmail.com"><img src="./gmail.svg" alt="Gmail" width="280" /></a>
-  <a href="https://instagram.com/guisq"><img src="./instagram.svg" alt="Instagram" width="280" /></a>
+  <a href="https://linkedin.com/in/guilhermesq-dev"><img src="./linkedin.svg" alt="LinkedIn" width="31%" /></a>
+  <a href="mailto:guilherme.squirino@gmail.com"><img src="./gmail.svg" alt="Gmail" width="31%" /></a>
+  <a href="https://instagram.com/guisq"><img src="./instagram.svg" alt="Instagram" width="31%" /></a>
 </p>
