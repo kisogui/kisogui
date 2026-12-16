@@ -26,9 +26,9 @@
 
 ### 📫 Sobre mim
 
-🎓 Estudante no Centro Universitário IBMR (Rio de Janeiro)  
-🌱 Aprendendo: Python, C# .NET, Docker e MySQL  
-🎯 Objetivo: Me tornar um desenvolvedor full-stack
+🎓  Formado no Centro Universitário IBMR (Rio de Janeiro) - Ciência da Computação 
+🌱 Stack: Python, Java, C# .NET, Docker e SQL
+🎯 Objetivo: Me tornar Engenheiro de IA.
 
 ---
 
