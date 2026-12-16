@@ -24,13 +24,6 @@
 
 ---
 
-### 📁 Projeto em Destaque
-
-- [**Portfolio**](https://github.com/kisogui/Portfolio_upgrade)  
-  🖼️ Meu portfólio pessoal com HTML + CSS (Flexbox, Grid e responsividade)
-
----
-
 ### 📫 Sobre mim
 
 🎓 Estudante no Centro Universitário IBMR (Rio de Janeiro)  
